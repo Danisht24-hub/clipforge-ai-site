@@ -1,23 +1,15 @@
-# ClipForge AI — website
+# ClipForge AI — legacy website redirects
 
-[![ClipForge AI](assets/social-preview.png)](https://danisht24-hub.github.io/clipforge-ai-site/)
+The official ClipForge website and source now live in one repository.
 
-Official static project website and documentation for **ClipForge AI**, a local-first video editing and authorized publishing application.
+- [Official website](https://danisht24-hub.github.io/ClipForge_AI/)
+- [Application repository](https://github.com/Danisht24-hub/ClipForge_AI)
+- [Download and release status](https://danisht24-hub.github.io/ClipForge_AI/download.html)
+- [Support](https://danisht24-hub.github.io/ClipForge_AI/support.html)
+- [Privacy](https://danisht24-hub.github.io/ClipForge_AI/privacy.html)
+- [Terms](https://danisht24-hub.github.io/ClipForge_AI/terms.html)
+- [Data deletion](https://danisht24-hub.github.io/ClipForge_AI/data-deletion.html)
 
-**[Website](https://danisht24-hub.github.io/clipforge-ai-site/) · [Main project](https://github.com/Danisht24-hub/ClipForge_AI) · [Windows release status](https://danisht24-hub.github.io/clipforge-ai-site/download.html)**
-
-## Website structure
-
-| Page | Purpose |
-| --- | --- |
-| [Overview](index.html) | Product and workflow |
-| [Workflow](guide.html) | Local editing guide |
-| [Download](download.html) | Version and release availability |
-| [Privacy](privacy.html) | Development disclosure |
-| [Terms](terms.html) | Distribution status |
-| [Data controls](data-deletion.html) | Local storage and authorization |
-| [Support](support.html) | Project updates and troubleshooting |
-
-Deploy from the `main` branch, root folder, with GitHub Pages. This site has no public login, analytics, installer executable, or upload service. The original film artwork and creator footage comparison are illustrative, not screenshots. The Windows action opens a release-status panel; the public installer remains unavailable. Older V1.6.2 documentation is retained under historical sections.
-
-The main source repository mirrors this design under `docs/`. RC5 remains an unsigned private evaluation build; never publish private workspace files, credentials or an installer before approval.
+This repository preserves old public page URLs and historical assets. Maintain
+the website in the application repository only. Keep GitHub Pages enabled here
+so existing links continue to work. This repository does not host an installer.
