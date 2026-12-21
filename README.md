@@ -18,6 +18,6 @@ Official static project website and documentation for **ClipForge AI**, a local-
 | [Data controls](data-deletion.html) | Local storage and authorization |
 | [Support](support.html) | Project updates and troubleshooting |
 
-Deploy from the `main` branch, root folder, with GitHub Pages. This site has no public login, analytics, installer executable, or upload service. The generated creator image and editor illustration are illustrative, not screenshots. Older V1.6.2 documentation is retained under historical sections.
+Deploy from the `main` branch, root folder, with GitHub Pages. This site has no public login, analytics, installer executable, or upload service. The original film artwork and creator footage comparison are illustrative, not screenshots. The Windows action opens a release-status panel; the public installer remains unavailable. Older V1.6.2 documentation is retained under historical sections.
 
 The main source repository mirrors this design under `docs/`. RC5 remains an unsigned private evaluation build; never publish private workspace files, credentials or an installer before approval.
